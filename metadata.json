@@ -1,0 +1,5 @@
+{
+  "name": "eTOC Research Assistant",
+  "description": "An intelligent assistant for genetics researcher Dr. John Schimenti. This app uses Gemini to determine his research interests based on public publications, then scans pasted electronic Tables of Contents (eTOCs) from scientific journals to identify and list the most relevant papers.",
+  "requestFramePermissions": []
+}
