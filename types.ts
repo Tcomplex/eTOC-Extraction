@@ -7,3 +7,10 @@ export interface Paper {
   doi?: string | null;
   url?: string | null;
 }
+
+export interface SavedProfile {
+  id: string;
+  name: string;
+  profile: string;
+  createdAt: string;
+}
